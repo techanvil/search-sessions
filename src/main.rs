@@ -1558,6 +1558,7 @@ fn search_deep_claude(
             "!**/subagents/**",
             "--glob",
             "!**/sessions-index.json",
+            "--",
             query,
         ])
         .args(&search_paths)
@@ -1716,6 +1717,7 @@ fn search_deep_openclaw(
             "*.jsonl",
             "--glob",
             "!*.deleted.*",
+            "--",
             query,
         ])
         .arg(base)
@@ -1891,6 +1893,7 @@ fn search_obsidian(query: &str, limit: usize, base: &Path) -> Vec<ObsidianMatch>
             "!.git/**",
             "--glob",
             "!.trash/**",
+            "--",
             query,
         ])
         .arg(base)
